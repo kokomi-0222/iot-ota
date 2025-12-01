@@ -1,0 +1,4 @@
+com\example\controller\IotOtaController.class
+com\example\mapper\IotOtaMapper.class
+com\example\entity\IotOtaEntity.class
+com\example\service\IotOtaService.class
